@@ -1,0 +1,1 @@
+import{t as e}from"./tarde.dzWiG46h.js";e().then(({gsap:e,conMovimiento:t})=>{e.matchMedia().add(t,()=>{for(let t of e.utils.toArray(`[data-canales-fila]`)){let n=Number(t.dataset.sentido);e.fromTo(t,{xPercent:n<0?0:-33,x:0},{xPercent:n<0?-33:0,x:0,ease:`none`,scrollTrigger:{trigger:t,start:`top bottom`,end:`bottom top`,scrub:.4}})}})});

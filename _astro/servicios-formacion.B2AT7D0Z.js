@@ -1,0 +1,1 @@
+var e={entrada:.45,llegada:95,comparador:{aLaVista:85,espera:.1}};export{e as t};

@@ -1,0 +1,1 @@
+import{t as e}from"./tarde.dzWiG46h.js";var t=()=>{document.documentElement.classList.remove(`animar`),window.__sinEntradas=!0},n=setTimeout(t,6e3);e().then(e=>{clearTimeout(n),e.iniciarScrollSuave(),e.iniciarMedidasAlDia(),e.iniciarLlegadaABloque(),e.iniciarApariciones(),e.iniciarCatalogo(),e.iniciarEntradasConTeclado()},()=>(clearTimeout(n),t()));

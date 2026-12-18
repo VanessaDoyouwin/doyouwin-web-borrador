@@ -1,0 +1,1 @@
+var{piezas:e}=globalThis.__ajustesEnDirecto??={piezas:new Map};function t(e,t,n=0,r){}export{t};

@@ -1,0 +1,1 @@
+document.addEventListener(`click`,e=>{e.target instanceof Element&&e.target.closest(`[data-saltos-directos] a[href^="#"]`)&&e.stopPropagation()});
